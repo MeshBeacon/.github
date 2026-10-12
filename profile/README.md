@@ -36,17 +36,17 @@ From the first SOS transmission to after-action reporting, MeshBeacon covers the
 | [meshbeacon](https://github.com/MeshBeacon/meshbeacon) | Ops dashboard — a Laravel & Livewire app that ingests MQTT, tracks incidents, and drives the kiosk display. |
 | [meshbeacon-firmware](https://github.com/MeshBeacon/meshbeacon-firmware) | Field devices — sketches for the Heltec V3 and Wio Tracker L1 Pro, built on CDP, to relay SOS and telemetry data across the mesh. |
 | [meshbeacon-uplink](https://github.com/MeshBeacon/meshbeacon-uplink) | LoRa gateway — our fork of Semtech's SX1302 concentrator HAL, stripped of LoRaWAN-specific code and integrated with CDP's packet processor to bridge the mesh straight to MQTT. |
-| MeshBeacon Mobile | Survivor app — a mobile app for people affected by a disaster to send an SOS and share their status directly into the mesh. Android app coming soon. |
+| [ots-meshbeacon-plugin](https://github.com/MeshBeacon/ots-meshbeacon-plugin) | OpenTAKServer plugin — bridges Duck telemetry into OpenTAKServer as CoT events and relays operator GeoChat/commands back to the mesh over an encrypted MQTT link. |
+| [openwrt-meshbeacon-package](https://github.com/MeshBeacon/openwrt-meshbeacon-package) | OpenWrt package feed — builds `clusterduckd` and its LuCI app for OpenWrt-based LoRa gateway hardware (mipsel, mips, and arm64 targets). |
+| [meshbeacon-mobile](https://github.com/MeshBeacon/meshbeacon-mobile) | Survivor app — a mobile app for people affected by a disaster to send an SOS and share their status directly into the mesh. [Available now on Google Play](https://play.google.com/store/apps/details?id=org.meshbeacon.clusterduck). |
 
 ## Get started
 
 ```bash
-git clone https://github.com/MeshBeacon/meshbeacon.git
-cd meshbeacon && composer install && npm install
-php artisan migrate --seed && npm run build
+curl -fsSL https://raw.githubusercontent.com/MeshBeacon/meshbeacon/main/install.sh | sh
 ```
 
-See the [full deployment guide](https://github.com/MeshBeacon/meshbeacon/wiki) for running it on your own infrastructure or on field hardware.
+The installer pulls the pre-built multi-arch Docker image from GHCR, generates your `.env` and admin credentials, and starts the container stack. See the [full deployment guide](https://github.com/MeshBeacon/meshbeacon/wiki) for configuration options or running on field hardware.
 
 ## Open source
 
