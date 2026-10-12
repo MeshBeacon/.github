@@ -43,7 +43,7 @@ From the first SOS transmission to after-action reporting, MeshBeacon covers the
 ## Get started
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/MeshBeacon/meshbeacon/main/install.sh | sh
+curl -fsSL https://sh.meshbeacon.org | sh
 ```
 
 The installer pulls the pre-built multi-arch Docker image from GHCR, generates your `.env` and admin credentials, and starts the container stack. See the [full deployment guide](https://github.com/MeshBeacon/meshbeacon/wiki) for configuration options or running on field hardware.
